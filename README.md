@@ -2,9 +2,10 @@
 
 Render {{name}} placeholders from a data object — dependency-free.
 
-No dependencies, no service to run — just the standard library.
+TypeScript Templater relies solely on the TypeScript standard library; no extra service or dependency is required.
 
 ```
 templater.ts
 ```
-See the test next to the source for usage.
+
+Run the TypeScript Templater test alongside the implementation to see concrete usage examples.
